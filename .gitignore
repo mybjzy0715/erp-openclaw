@@ -39,10 +39,16 @@ data/deepagent_venv/
 # 下载目录
 ERP_OPENCLAW/src/download/
 
+# 部署文档（不公开）
+data/ERP_OPENCLAW_*.md
+data/GitHub_*.md
+data/send_mail.py
+
 # 系统文件
 Thumbs.db
 Desktop.ini
 .DS_Store
 
-# 大文件 (>100MB)
+# 大文件 / 冗余
 MotorcyclePartsProcurementSystem/logs/
+ERP_OPENCLAW/*.sql
