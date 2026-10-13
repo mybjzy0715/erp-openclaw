@@ -1,6 +1,6 @@
 # ERP OpenClaw — 摩托车零部件智能采购助手
 
-一个技术同构于“携程 AI 助手”架构的摩托车零部件采购管理系统。
+
 
 项目采用 **DeepAgent + MCP + SpringBoot + Vue 3** 全栈架构，前端提供类 ChatGPT 的对话式交互界面，后端通过 LangGraph 编排多个采购子助手，经由 MCP 协议调用 SpringBoot REST API 完成供应商查询、零部件搜索、库存预警、采购订单创建等业务操作。
 
@@ -290,4 +290,4 @@ OPENAI_BASE_URL=https://api.deepseek.com/v1
 
 ---
 
-*技术同构于携程 AI 助手架构 — DeepAgent + MCP + SpringBoot + Vue*
+* DeepAgent + MCP + SpringBoot + Vue*
